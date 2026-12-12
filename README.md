@@ -46,30 +46,6 @@ Dideklarasikan di `AndroidManifest.xml`:
 
 ---
 
-## 🛠️ Struktur File Penting
-```text
-app/src/main/
-├── AndroidManifest.xml
-├── java/com/example/belajarmobile/
-│   ├── MainActivity.kt            # Layar utama, form profil, kamera profil & lokasi
-│   ├── SecondActivity.kt          # Layar detail kartu profil & inisial nama
-│   ├── UserListActivity.kt        # Layar daftar pengguna dari API JSONPlaceholder
-│   ├── UserAdapter.kt             # Adapter RecyclerView pengguna
-│   ├── ApiService.kt              # Endpoint Retrofit (@GET("users"))
-│   ├── RetrofitClient.kt          # Singleton instance Retrofit + Gson
-│   ├── User.kt                    # Model data User API
-│   ├── DeviceActivity.kt          # Layar fitur perangkat (Kamera, Lokasi, Notifikasi)
-│   ├── LokasiIndonesiaHelper.kt   # Helper validasi wilayah, alamat & waktu Indonesia
-│   ├── Catatan.kt                 # Entity Room Database
-│   ├── CatatanDao.kt              # DAO Room Database
-│   └── AppDatabase.kt             # Kelas Database Room
-└── res/
-    ├── drawable/                  # Latar belakang rounded card, input & avatar
-    ├── layout/                    # activity_main, activity_second, activity_user_list, item_user, activity_device
-    └── values/                    # colors.xml, strings.xml, themes.xml
-```
-
----
 
 ## ⚙️ Spesifikasi Teknis & Build
 * **Package / Application ID:** `com.example.belajarmobile`

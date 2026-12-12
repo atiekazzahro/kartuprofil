@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gabungan Pertemuan 5 + Pertemuan 6 + Pertemuan 12. -->
+<resources>
+    <string name="app_name">Kartu Profil</string>
+    <string name="judul_profil">Profil Saya</string>
+    <string name="subjudul_profil">Mahasiswa Informatika</string>
+    <string name="deskripsi_profil">Suka belajar pemrograman mobile dan menjelajahi hal baru.</string>
+    <string name="hint_nama">Nama lengkap</string>
+    <string name="hint_email">Alamat email</string>
+    <string name="tombol_simpan">Simpan</string>
+    <string name="tombol_batal">Batal</string>
+    <string name="desc_foto">Foto profil</string>
+
+    <!-- TAMBAHAN Pertemuan 6 -->
+    <string name="judul_tentang">Tentang Saya</string>
+    <string name="tombol_kembali">Kembali</string>
+
+    <!-- TAMBAHAN Pertemuan 12 -->
+    <string name="fitur_perangkat">Fitur Perangkat (Kamera &amp; Lokasi)</string>
+    <string name="judul_fitur">Eksplorasi Fitur Perangkat</string>
+    <string name="subjudul_fitur">Kamera, Lokasi Real-Time Indonesia &amp; Notifikasi</string>
+    <string name="tombol_notifikasi">Tampilkan Notifikasi</string>
+    <string name="tombol_kamera">Ambil Foto (Kamera)</string>
+    <string name="tombol_lokasi">Lokasi Real-Time Indonesia</string>
+    <string name="tombol_henti_lokasi">Hentikan Pelacakan Real-Time</string>
+    <string name="desc_foto_kamera">Hasil foto kamera</string>
+    <string name="status_awal_perangkat">Pilih tombol di atas untuk mengambil foto kamera, memantau lokasi real-time di Indonesia, atau menampilkan notifikasi.</string>
+</resources>

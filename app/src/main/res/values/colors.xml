@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Warna Aesthetic Soft Warm Beige / Cottagecore (sesuai gambar) -->
+    <color name="bg_main">#FBF8F3</color>    <!-- Latar belakang krem hangat soft -->
+    <color name="card_bg">#F4EFEA</color>    <!-- Background widget / card krem -->
+    <color name="card_inner">#FAF6F0</color>    <!-- Background card dalam -->
+    <color name="card_stroke">#EAE1D7</color>    <!-- Garis tepi halus -->
+
+    <!-- Warna Aksen & Tombol -->
+    <color name="primary">#C28E79</color>    <!-- Warm terracotta / soft brown blush -->
+    <color name="primary_dark">#A6735E</color>    <!-- Terracotta gelap -->
+    <color name="sage_green">#9EA992</color>    <!-- Soft sage green (ikon telpon/browser) -->
+    <color name="dusty_rose">#CCA59A</color>    <!-- Soft dusty rose pink (ikon chat) -->
+    <color name="warm_wood">#A8866E</color>    <!-- Soft warm cocoa / wood (ikon kamera) -->
+    <color name="light_peach">#EBDCD5</color>    <!-- Tombol batal / soft peach -->
+    <color name="accent_gold">#C9A874</color>    <!-- Aksen kutipan/bintang -->
+
+    <!-- Warna Teks -->
+    <color name="text_title">#3E3228</color>    <!-- Espresso dark brown untuk judul & header -->
+    <color name="text_sub">#7D6D60</color>    <!-- Warm medium brown untuk subjudul/keterangan -->
+    <color name="text_muted">#A39486</color>    <!-- Muted soft beige-brown untuk placeholder/status -->
+    <color name="surface">#FBF8F3</color>    <!-- Kompatibilitas dengan surface lama -->
+</resources>

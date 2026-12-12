@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg_main" android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingVertical="24dp">
+
+        <!-- Header Quote Aesthetic -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:text="• be proud of how hard you're trying •" android:textColor="@color/text_sub" android:textSize="13sp" android:textStyle="italic" android:layout_marginBottom="16dp" />
+
+        <!-- Card Kartu Profil Detail -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="24dp" app:cardElevation="2dp" app:cardBackgroundColor="@color/card_bg" android:layout_marginBottom="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+
+                <!-- Avatar Inisial / Foto Bulat Aesthetic -->
+                <FrameLayout android:layout_width="80dp" android:layout_height="80dp" android:layout_gravity="center_horizontal">
+                    <TextView android:id="@+id/tvInisial" android:layout_width="80dp" android:layout_height="80dp" android:background="@drawable/bg_avatar_circle" android:gravity="center" android:textColor="@color/primary" android:textSize="28sp" android:textStyle="bold" android:fontFamily="serif" />
+                    <ImageView android:id="@+id/ivFotoDiterima" android:layout_width="80dp" android:layout_height="80dp" android:background="@drawable/bg_avatar_circle" android:scaleType="centerCrop" android:visibility="gone" android:contentDescription="Foto Profil" />
+                </FrameLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/judul_tentang" android:textColor="@color/text_title" android:textSize="22sp" android:textStyle="bold" android:fontFamily="serif" />
+
+                <!-- Detail Data Dalam Box Card Inner -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="16dp" android:background="@drawable/bg_input_field" android:padding="16dp">
+
+                    <TextView android:id="@+id/tvNamaDiterima" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_title" android:textSize="18sp" android:textStyle="bold" />
+
+                    <TextView android:id="@+id/tvEmailDiterima" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/text_sub" android:textSize="14sp" />
+
+                    <TextView android:id="@+id/tvUmurDiterima" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" />
+
+                    <TextView android:id="@+id/tvLokasiDiterima" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/text_sub" android:textSize="13sp" />
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="10dp" android:background="@color/card_stroke" />
+
+                    <TextView android:id="@+id/tvDeskripsi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/deskripsi_profil" android:textColor="@color/text_sub" android:textSize="14sp" android:lineSpacingExtra="3dp" />
+                </LinearLayout>
+
+                <!-- Tombol Kembali -->
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnKembali" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="20dp" android:text="@string/tombol_kembali" android:textColor="@android:color/white" app:backgroundTint="@color/primary" app:cornerRadius="18dp" android:textAllCaps="false" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:text="♡ bloom with grace ♡" android:textColor="@color/text_muted" android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
